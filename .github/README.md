@@ -1,5 +1,10 @@
 # LighthouseSync
 
+> [!IMPORTANT]
+> **LighthouseSync has moved to [ronaldburns/LighthouseSync](https://github.com/ronaldburns/LighthouseSync),** a fork of
+> LHSync. Downloads, updates and issues are there, and installed copies keep updating by themselves. This is the old
+> repository, a fork of QuestLHSync. It's only kept for its pull requests and its releases up to 1.28.6.
+
 [![Latest release](https://img.shields.io/github/v/release/ronaldburns/LighthouseSync?label=release)](https://github.com/ronaldburns/LighthouseSync/releases/latest)
 [![Release workflow](https://github.com/ronaldburns/LighthouseSync/actions/workflows/release.yml/badge.svg)](https://github.com/ronaldburns/LighthouseSync/actions/workflows/release.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-blue)](../LICENSE)
